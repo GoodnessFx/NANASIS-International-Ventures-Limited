@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Outlet, Link, useLocation } from "react-router";
 import { Menu, X } from "lucide-react";
+import { Logo } from "./Logo";
 import { WhatsAppIcon } from "./ui/WhatsAppIcon";
 import { NewArrivalsPopup } from "./NewArrivalsPopup";
 import { SplashScreen } from "./ui/SplashScreen";
@@ -28,11 +29,7 @@ export function Layout() {
       <header className="sticky top-0 z-50 bg-primary text-primary-foreground shadow-md">
         <div className="mx-auto flex items-center justify-between px-4 py-4 max-w-7xl lg:px-8">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <div className="text-2xl tracking-wider font-bold">
-              NANA<span className="text-accent">SIS</span>
-            </div>
-          </Link>
+          <Logo />
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-6">
@@ -120,11 +117,11 @@ export function Layout() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {/* Brand */}
             <div className="md:col-span-2">
-              <div className="text-2xl tracking-wider font-bold mb-4">
-                NANA<span className="text-accent">SIS</span>
+              <div className="text-2xl tracking-wider font-bold mb-4 flex items-center gap-2">
+                <Logo />
               </div>
               <p className="text-primary-foreground/80 mb-4 max-w-sm">
-                Original Kitchen and Household Items, Imported and Trusted. A proud women-owned business dedicated to bringing quality to your home.
+                Importer and Exporter of all kinds of Gift Items and General Goods.
               </p>
               <div className="flex gap-4">
                 <a
@@ -170,15 +167,16 @@ export function Layout() {
             <div>
               <h3 className="font-bold mb-4">Contact</h3>
               <div className="space-y-2 text-primary-foreground/80">
-                <p>Block MP Shop 18, Ebute Ero Market</p>
+                <p>Block MP7, Shop 18, Ebute Ero Market (Garage)</p>
                 <p>Lagos Island, Lagos</p>
-                <p>0703 380 1409</p>
+                <p>Phone: 0703 380 1409, 0812 751 9636, 0811 442 2211</p>
+                <p>Email: nanasisventures@gmail.com</p>
               </div>
             </div>
           </div>
 
           <div className="border-t border-white/10 mt-8 pt-8 text-center text-primary-foreground/60">
-            <p>&copy; 2026 NANASIS International Ventures Limited. All rights reserved.</p>
+            <p>&copy; 2026 NANASIS International Ventures Limited. RC 9259950. All rights reserved.</p>
           </div>
         </div>
       </footer>

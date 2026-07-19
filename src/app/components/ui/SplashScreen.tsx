@@ -53,7 +53,7 @@ export function SplashScreen() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 1, delay: 1.2 }}
-              className="text-[10px] md:text-xs font-medium text-[#8B1A1A] tracking-[0.4em] uppercase text-center mt-4"
+              className="text-[10px] md:text-xs font-medium text-accent tracking-[0.4em] uppercase text-center mt-4"
             >
               Original Kitchen & Household Items
             </motion.div>
@@ -64,7 +64,7 @@ export function SplashScreen() {
             initial={{ width: 0 }}
             animate={{ width: "100%" }}
             transition={{ duration: 2.5, delay: 0.5, ease: "easeInOut" }}
-            className="absolute bottom-0 left-0 h-1 bg-[#8B1A1A]"
+            className="absolute bottom-0 left-0 h-1 bg-accent"
           />
         </motion.div>
       )}

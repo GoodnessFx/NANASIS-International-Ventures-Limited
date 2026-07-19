@@ -1,21 +1,30 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --font-size: 18px;
+  --font-size: 16px;
   --background: #FDF6EE;
   --foreground: #2D2D2D;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --font-size: 18px;
+  }
+}
+
+:root {
   --card: #ffffff;
   --card-foreground: #2D2D2D;
   --popover: #ffffff;
   --popover-foreground: #2D2D2D;
-  --primary: #8B1A1A;
-  --primary-foreground: #FDF6EE;
-  --secondary: #2D2D2D;
-  --secondary-foreground: #FDF6EE;
-  --muted: #F5E8D9;
-  --muted-foreground: #6b6b6b;
-  --accent: #8B1A1A;
-  --accent-foreground: #FDF6EE;
+  --primary: #0a1f44; /* deep navy */
+  --primary-foreground: #f5f5f5; /* near white */
+  --secondary: #2D2D2D; /* keep for dark text */
+  --secondary-foreground: #f5f5f5;
+  --muted: #fafafa; /* light neutral */
+  --muted-foreground: #4a4a4a;
+  --accent: #cfa42e; /* warm gold */
+  --accent-foreground: #0a1f44;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
   --border: rgba(0, 0, 0, 0.1);
