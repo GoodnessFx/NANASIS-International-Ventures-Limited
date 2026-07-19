@@ -1,28 +1,23 @@
 import React, { useState } from "react";
 import { Outlet, Link, useLocation } from "react-router";
-import { ShoppingCart, Menu, X } from "lucide-react";
-import { useCart } from "../context/CartContext";
+import { Menu, X } from "lucide-react";
 import { WhatsAppIcon } from "./ui/WhatsAppIcon";
 import { NewArrivalsPopup } from "./NewArrivalsPopup";
 import { SplashScreen } from "./ui/SplashScreen";
 
 export function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const { getCartCount } = useCart();
   const location = useLocation();
-  const cartCount = getCartCount();
 
   const navigation = [
     { name: "Home", href: "/" },
     { name: "Shop", href: "/shop" },
-    { name: "Lookbook", href: "/lookbook" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
-    { name: "Track Order", href: "/track" },
   ];
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Vibe District, I'd like to place an order!"
+    "Hi NANASIS, I'd like to place an order!"
   );
 
   return (
@@ -35,7 +30,7 @@ export function Layout() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <div className="text-2xl tracking-wider font-bold">
-              VIBE <span className="text-accent">DISTRICT</span>
+              NANA<span className="text-accent">SIS</span>
             </div>
           </Link>
 
@@ -56,17 +51,6 @@ export function Layout() {
 
           {/* Cart & Mobile Menu */}
           <div className="flex items-center gap-4">
-            <Link
-              to="/cart"
-              className="relative p-2 hover:bg-white/10 rounded-lg transition-colors"
-            >
-              <ShoppingCart className="w-6 h-6" />
-              {cartCount > 0 && (
-                <span className="absolute -top-1 -right-1 bg-accent text-primary text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold">
-                  {cartCount}
-                </span>
-              )}
-            </Link>
 
             {/* Mobile Menu Button */}
             <button
@@ -107,18 +91,18 @@ export function Layout() {
       <div className="bg-accent text-primary overflow-hidden py-2">
         <div className="animate-marquee whitespace-nowrap flex gap-8">
           {[...Array(3)].map((_, i) => (
-            <div key={i} className="inline-flex gap-8 items-center">
-              <span>NEW DROPS</span>
+            <div key={i} className="inline-flex gap-8 items-center font-bold tracking-widest text-sm">
+              <span>NEW ARRIVALS</span>
               <span>✦</span>
-              <span>SNAPBACKS</span>
+              <span>PREMIUM COOKWARE</span>
               <span>✦</span>
-              <span>DURAGS</span>
+              <span>STAINLESS CUTLERY</span>
               <span>✦</span>
-              <span>BEANIES</span>
+              <span>STORAGE SOLUTIONS</span>
               <span>✦</span>
-              <span>FINGER SLEEVES</span>
+              <span>HOME ESSENTIALS</span>
               <span>✦</span>
-              <span>FREE DELIVERY ON ORDERS ABOVE ₦15,000</span>
+              <span>ORIGINAL KITCHEN ITEMS</span>
               <span>✦</span>
             </div>
           ))}
@@ -137,22 +121,14 @@ export function Layout() {
             {/* Brand */}
             <div className="md:col-span-2">
               <div className="text-2xl tracking-wider font-bold mb-4">
-                VIBE <span className="text-accent">DISTRICT</span>
+                NANA<span className="text-accent">SIS</span>
               </div>
-              <p className="text-primary-foreground/80 mb-4">
-                Premium quality caps and durags for every vibe, every lifestyle.
+              <p className="text-primary-foreground/80 mb-4 max-w-sm">
+                Original Kitchen and Household Items, Imported and Trusted. A proud women-owned business dedicated to bringing quality to your home.
               </p>
               <div className="flex gap-4">
                 <a
-                  href="https://www.instagram.com/vibe_district0?igsh=MXE0YXR3NHlncGYzMQ=="
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-accent transition-colors"
-                >
-                  Instagram
-                </a>
-                <a
-                  href={`https://wa.me/2348140082457?text=${whatsappMessage}`}
+                  href={`https://wa.me/2347033801409?text=${whatsappMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-accent transition-colors"
@@ -175,6 +151,18 @@ export function Layout() {
                     {item.name}
                   </Link>
                 ))}
+                <Link
+                  to="/certifications"
+                  className="block text-primary-foreground/80 hover:text-accent transition-colors"
+                >
+                  Certifications
+                </Link>
+                <Link
+                  to="/policy"
+                  className="block text-primary-foreground/80 hover:text-accent transition-colors"
+                >
+                  Company Policies
+                </Link>
               </div>
             </div>
 
@@ -182,22 +170,22 @@ export function Layout() {
             <div>
               <h3 className="font-bold mb-4">Contact</h3>
               <div className="space-y-2 text-primary-foreground/80">
-                <p>Moremi Building, OUI, Lagos</p>
-                <p>08140082457</p>
-                <p>@vibe_district0</p>
+                <p>Block MP Shop 18, Ebute Ero Market</p>
+                <p>Lagos Island, Lagos</p>
+                <p>0703 380 1409</p>
               </div>
             </div>
           </div>
 
           <div className="border-t border-white/10 mt-8 pt-8 text-center text-primary-foreground/60">
-            <p>&copy; 2026 Vibe District. All rights reserved.</p>
+            <p>&copy; 2026 NANASIS International Ventures Limited. All rights reserved.</p>
           </div>
         </div>
       </footer>
 
       {/* Floating WhatsApp Button */}
       <a
-        href={`https://wa.me/2348140082457?text=${whatsappMessage}`}
+        href={`https://wa.me/2347033801409?text=${whatsappMessage}`}
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.5)] hover:shadow-[0_0_30px_rgba(37,211,102,0.8)] hover:scale-110 transition-all z-50 group"

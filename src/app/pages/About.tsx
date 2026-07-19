@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "motion/react";
-import { Award, Palette, Truck, Users } from "lucide-react";
+import { ShieldCheck, Truck, UtensilsCrossed, Building2 } from "lucide-react";
 
 export function About() {
   return (
@@ -9,8 +9,8 @@ export function About() {
       <section className="relative py-24 md:py-32 flex items-center justify-center overflow-hidden bg-black text-white">
         <div className="absolute inset-0 z-0">
           <img
-            src="/hero-banner.png"
-            alt="About Vibe District"
+            src="/store_about_1784485121213.png"
+            alt="About NANASIS"
             className="w-full h-full object-cover opacity-60"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60"></div>
@@ -22,7 +22,7 @@ export function About() {
             animate={{ opacity: 1, y: 0 }}
             className="text-6xl md:text-8xl font-black mb-6 tracking-tighter"
           >
-            About <span className="text-accent">Vibe District</span>
+            About <span className="text-accent">NANASIS</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -30,43 +30,40 @@ export function About() {
             transition={{ delay: 0.2 }}
             className="text-xl md:text-2xl text-white/90 font-medium max-w-2xl mx-auto"
           >
-            Premium streetwear caps and durags crafted for every vibe, every lifestyle.
+            Original Kitchen and Household Items, Imported and Trusted.
           </motion.p>
         </div>
       </section>
 
       {/* Story */}
       <section className="relative py-24 px-4 overflow-hidden">
-        {/* Background Image with Overlay */}
-        <div className="absolute inset-0 z-0">
-           <img
-             src="/products/cap-blue-green.jpeg"
-             alt="Our Story Background"
-             className="w-full h-full object-cover"
-           />
-           <div className="absolute inset-0 bg-black/70 backdrop-blur-[2px]"></div>
-         </div>
-
-        <div className="relative z-10 max-w-4xl mx-auto text-white">
+        <div className="absolute inset-0 z-0 bg-primary/5"></div>
+        <div className="relative z-10 max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="bg-black/40 p-8 md:p-12 rounded-3xl border border-white/10 backdrop-blur-md"
+            className="bg-card p-8 md:p-12 rounded-3xl border border-border/20 shadow-xl"
           >
-            <h2 className="text-4xl font-black mb-8 text-accent">Our Story</h2>
-            <div className="space-y-6 text-lg md:text-xl font-medium text-white/90 leading-relaxed">
+            <div className="flex items-center gap-4 mb-8">
+              <h2 className="text-4xl font-black text-primary">Our Story</h2>
+              <span className="bg-accent text-primary px-4 py-1 text-sm font-bold uppercase tracking-widest rounded-full">
+                Women-Owned Business
+              </span>
+            </div>
+            
+            <div className="space-y-6 text-lg md:text-xl font-medium text-foreground/90 leading-relaxed">
               <p>
-                Founded by a visionary entrepreneur from Lagos, <span className="text-accent font-black">Vibe District</span> is established and run from the heart of <span className="text-accent">OUI Ife</span>. 
-                The brand is led by a dedicated nursing student who balances the rigors of healthcare education with a passion for premium streetwear.
+                Founded and operated in the bustling heart of <span className="text-accent font-black">Ebute Ero Market, Lagos</span>, 
+                <span className="text-accent font-black"> NANASIS International Ventures Limited</span> is a proud women-owned enterprise dedicated to transforming Nigerian homes.
               </p>
               <p>
-                We don't just sell headwear; we curate an experience. Vibe District is built on the philosophy of providing 
-                <span className="text-accent font-black"> premium, affordable, and high-quality</span> accessories for those who value style without compromise. 
-                Every piece in our collection is handpicked to ensure it meets our rigorous standards for comfort and aesthetic appeal.
+                We believe that the kitchen is the heart of every home. That's why we don't just sell products; we provide 
+                <span className="text-accent font-black"> authentic, durable, and premium</span> household items that stand the test of time. 
+                Every piece in our inventory is carefully imported and vetted to ensure it meets our rigorous standards for quality and functionality.
               </p>
               <p>
-                From the bustling streets of Lagos to the academic halls of Ife, Vibe District represents the hustle, the ambition, and the unique vibe of the modern trendsetter.
+                From professional-grade cookware to elegant dining sets, NANASIS represents trust, quality, and a commitment to making every household's daily routine a beautiful experience.
               </p>
             </div>
           </motion.div>
@@ -80,31 +77,31 @@ export function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               {
-                icon: Award,
-                title: "Quality Guaranteed",
+                icon: ShieldCheck,
+                title: "Original Quality",
                 description:
-                  "Premium materials and expert craftsmanship in every piece we create.",
+                  "100% authentic and premium household items imported for durability.",
               },
               {
-                icon: Palette,
-                title: "Available in Multiple Colours",
+                icon: UtensilsCrossed,
+                title: "Extensive Selection",
                 description:
-                  "Express yourself with our wide range of colors and custom options.",
+                  "From cookware to modern appliances, everything your kitchen needs.",
               },
               {
                 icon: Truck,
-                title: "Fast & Reliable Delivery",
+                title: "Nationwide Delivery",
                 description:
-                  "Quick delivery across Lagos and nationwide shipping available.",
+                  "Fast and secure delivery to your doorstep across Nigeria.",
               },
               {
-                icon: Users,
-                title: "Bulk Orders Welcome",
+                icon: Building2,
+                title: "Wholesale & Retail",
                 description:
-                  "Special pricing for corporate gifts, events, and bulk purchases.",
+                  "Special pricing available for bulk purchases and distributors.",
               },
             ].map((value, index) => (
-              <motion.div
+               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -123,75 +120,29 @@ export function About() {
         </div>
       </section>
 
-      {/* Products */}
-      <section className="py-16 px-4 max-w-7xl mx-auto">
-        <h2 className="text-4xl font-black text-center mb-12">What We Offer</h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {[
-            {
-              title: "Snapbacks",
-              description:
-                "Classic fit, modern style. Adjustable for every head size with premium embroidery.",
-              features: ["Classic fit", "Adjustable", "Premium embroidery"],
-            },
-            {
-              title: "Durags",
-              description:
-                "Satin smooth and breathable. Perfect for waves, comfort, and style.",
-              features: ["Satin smooth", "Breathable", "Extra-long ties"],
-            },
-            {
-              title: "Custom Caps",
-              description:
-                "Your design, your vibe. Custom embroidery and personalization available.",
-              features: ["Your design", "Your vibe", "Premium quality"],
-            },
-          ].map((product, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              className="bg-card p-6 rounded-lg shadow-md"
-            >
-              <h3 className="font-black text-2xl mb-3">{product.title}</h3>
-              <p className="text-muted-foreground mb-4">{product.description}</p>
-              <ul className="space-y-2">
-                {product.features.map((feature, i) => (
-                  <li key={i} className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-accent rounded-full"></div>
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-          ))}
-        </div>
-      </section>
-
       {/* Location */}
       <section className="py-16 bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-4xl font-black mb-4">Visit Us</h2>
-          <p className="text-xl mb-2">Moremi Building, OUI, Lagos</p>
+          <h2 className="text-4xl font-black mb-4">Visit Our Store</h2>
+          <p className="text-xl mb-2">Block MP Shop 18, Ebute Ero Market</p>
+          <p className="text-xl mb-2">Lagos Island, Lagos</p>
           <p className="text-primary-foreground/80 mb-6">
-            Open All Week, 10am - 7pm
+            Open Monday - Saturday, 9am - 6pm
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/2348140082457"
+              href="https://wa.me/2347033801409"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-accent text-primary px-8 py-4 rounded-lg font-bold hover:scale-105 transition-transform"
+              className="inline-block bg-[#25D366] text-white px-8 py-4 rounded-lg font-bold hover:scale-105 transition-transform"
             >
               Chat on WhatsApp
             </a>
             <a
-              href="tel:+2348140082457"
+              href="tel:+2347033801409"
               className="inline-block bg-transparent border-2 border-primary-foreground px-8 py-4 rounded-lg font-bold hover:bg-primary-foreground hover:text-primary transition-colors"
             >
-              Call Us
+              Call Us (0703 380 1409)
             </a>
           </div>
         </div>
